@@ -120,3 +120,17 @@ De tre tekstfilene og alle 41 PDF-ene under `kildemateriale/` kunne åpnes. Tota
 **Testet lokalt.** Alle 134 oppgavelenker og deres fagankre, årgangenes rekkefølge og summer på 100 poeng, begrepssøk, skjulte svar, retur til valgt treningsvariant og de interaktive beregningene er kontrollert. Nettlesertesten ble kjørt via HTTP under `/fag-side/`, med skrivebordsvisning og mobilbredder på 320 og 375 piksler. Graf og originalfiler ga 404 på forhåndsvisningsserveren.
 
 Privat filoversikt med side- og linjetall ligger i `graphify-out/corpus-coverage.json`. `graphify-out/cg-review.md` og `graphify-out/ip-review.md` dokumenterer OCR, nærlesing og visuell kontroll per kildegruppe.
+
+## Oppgavetekst, figurer og egenøving
+
+I [eksamenstreningen](visdat/eksamen.html) viser hver av de 134 deloppføringene oppgaveteksten med tilhørende figurer fra årgangens NoAnswers-fil. Flere deloppføringer kan dele en originaloppgave. 70 bildeutsnitt dekker de 55 fagoppgavene. «Åpne i full størrelse» lar deg forstørre formler og små etiketter. Kilde og PDF-side står ved oppgaven. De engelske bildene er de samme på begge språk.
+
+[Egne treningsoppgaver](visdat/eksamen.html?modus=varianter) har eget temafilter og egne løsningsforslag. Publiseringslisten omfatter WebP-utsnittene i `visdat/oppgavebilder/`. De komplette eksamensfilene ligger fortsatt i det lokale kildematerialet.
+
+## Prøveeksamener
+
+Velg **Øv igjen** ved en oppgave du vil komme tilbake til. [Markerte oppgaver](visdat/merket.html) i hovedmenyen samler tidligere eksamensoppgaver, egenøving, kapitteløvinger og oppgaver fra begge prøveeksamenene. Du kan fjerne markeringen ved oppgaven eller i listen. Markeringene gjelder samme oppgave på begge språk og lagres i informasjonskapsler i nettleseren i opptil ett år.
+
+[Sett 1](visdat/proveeksamen.html) og [sett 2](visdat/proveeksamen.html?sett=2) har hver tolv illustrerte oppgaver, 80 øvingspoeng og foreslått tid på 120 minutter. Begge dekker grafikk og bildebehandling med dyp læring. Sett 2 trener blant annet bitfordeling, synlighet, morfologi og bakoverpropagering. Pensumkartet begrunner også oppgaver om emner som alfa og separable filtre.
+
+Velg «Fasit og løsningsforslag» øverst i settet for å se mellomregning og begrunnelser til alle delspørsmål. Du kan også åpne én løsning om gangen fra gjennomgangen nederst. Kladdene lagres separat i fanen. [Løsningsforslag til sett 1](visdat/proveeksamen.html?sett=1&vis=losninger) · [Løsningsforslag til sett 2](visdat/proveeksamen.html?sett=2&vis=losninger)

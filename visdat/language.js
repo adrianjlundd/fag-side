@@ -131,6 +131,8 @@
       await load(file + suffix + '.js');
     }
     await window.visdatPageReady;
+    await load('markeringer.js');
+    await window.visdatMarksReady;
     await document.fonts.ready;
     requestAnimationFrame(() => requestAnimationFrame(() => {
       if (!restoreState() && location.hash) {

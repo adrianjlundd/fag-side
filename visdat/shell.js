@@ -1,4 +1,11 @@
 window.visdatNorwegianShell = {
+  "Marked exercises · Visdat TDT4195": "Markerte oppgaver · Visdat TDT4195",
+  "New practice exercises": "Egne treningsoppgaver",
+  "Mock exam · Visdat TDT4195": "Prøveeksamen · Visdat TDT4195",
+  "Mock exam": "Prøveeksamen",
+  "Choose one of two illustrated, two-hour papers. Each has its own answer key and worked solutions.": "Velg mellom to totimerssett med illustrerte oppgaver. Hvert sett har egen fasit med løsningsforslag.",
+  "Paper 1": "Sett 1",
+  "Paper 2": "Sett 2",
   "TDT4195 · Introduction to Visual Computing": "TDT4195 · Grunnleggende visuell databehandling",
   "Open the TDT4195 study site": "Åpne studiesiden for TDT4195",
   "Glossary · Visdat TDT4195": "Begreper · Visdat TDT4195",

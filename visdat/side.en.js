@@ -385,8 +385,7 @@
     const allModes = [
       ["2024", "Autumn 2024"],
       ["2025", "Autumn 2025"],
-      ["tema", "Practise by topic"],
-      ["varianter", "Our practice variants"],
+      ["tema", "Both years"],
     ];
     const mode = params.get("aar") || params.get("modus") || "tema";
     const topic = params.get("k") || "";
@@ -417,8 +416,8 @@
       location.href = url(
         "eksamen.html",
         /^20/.test(newMode)
-          ? { aar: newMode, k: newTopic, id }
-          : { modus: newMode, k: newTopic, id },
+          ? { aar: newMode, k: newTopic, id, lang: params.get("lang") }
+          : { modus: newMode, k: newTopic, id, lang: params.get("lang") },
       );
     };
     view.innerHTML =
@@ -426,18 +425,22 @@
       header(
         "QUESTION BANK",
         "Exam practice",
-        "Choose an exam paper to follow its original order, or focus on one topic. All proposed solutions are initially hidden.",
+        "Choose past exam questions from 2024 and 2025, or try newly written exercises on the same topics.",
       ) +
-      "<div class=\"practice-shell\"><div class=\"filters\"><label for=\"mode\">Practice mode<select id=\"mode\">" +
-      options(allModes, mode) +
-      "</select></label><label for=\"topic\">Topic<select id=\"topic\">" +
+      '<nav class="exercise-modes" aria-label="Question banks"><a href="' +
+        url("eksamen.html", {modus:"tema", k:topic}) + '"' + (mode!=="varianter"?' aria-current="page"':'') + '>Past exam questions</a><a href="' +
+        url("eksamen.html", {modus:"varianter", k:topic}) + '"' + (mode==="varianter"?' aria-current="page"':'') + '>New practice exercises</a></nav>' +
+      '<div class="practice-shell"><div class="filters">' +
+      (mode === "varianter" ? "" :
+        '<label for="mode">Year<select id="mode">' + options(allModes, mode) + '</select></label>') +
+      '<label for="topic">Topic<select id="topic">' +
       options(
         [["", "All topics"], ...chapters.map((ch) => [ch.slug, ch.title])],
         topic,
       ) +
       '</select></label></div><div id="exercise"></div></div>';
-    document.querySelector("#mode").onchange = (e) =>
-      change(e.target.value, "", "");
+    const yearFilter = document.querySelector("#mode");
+    if (yearFilter) yearFilter.onchange = e => change(e.target.value, topic, "");
     document.querySelector("#topic").onchange = (e) =>
       change(mode, e.target.value, "");
     const container = document.querySelector("#exercise");
@@ -474,14 +477,11 @@
         "</p><h2>" +
         escape(q.tema) +
         '</h2><p class="meta">' +
-        escape(q.id) +
-        " · " +
-        escape(q.del) +
-        (points ? " · " + escape(points) : "") +
+        (variantOnly ? escape(ch.title) : escape(q.id) + " · " + escape(q.del) + (points ? " · " + escape(points) : "")) +
         "</p>";
       if (!variantOnly) {
         card +=
-          "<p>Use the original paper for the question wording and any figures.</p>" +
+          originalQuestionImages(q, escape) +
           source(q.kilde) +
           '<p class="source">' +
           escape(q.svarstatus) +
@@ -491,16 +491,19 @@
             escape(q.originalSvar) + source(q.fasitkilde),
             q.svarstatus,
           );
+        card += '<p><a href="' + url("eksamen.html", {modus:"varianter", k:topic, id:q.id}) + '">' +
+          "Try the related practice exercise" + '</a></p>';
+      } else {
+        card +=
+          "<p>" +
+          escape(q.variant) +
+          "</p>" +
+          reveal(
+            "Show answer",
+            escape(q.losning),
+            "Our proposed solution to the variant",
+          );
       }
-      card +=
-        "<p class=\"variant-title\">Our practice variant</p><p>" +
-        escape(q.variant) +
-        "</p>" +
-        reveal(
-          "Show answer",
-          escape(q.losning),
-          "Our proposed solution to the variant",
-        );
     }
     container.innerHTML =
       "<label for=\"pick\">Question " +
@@ -509,9 +512,9 @@
       selected.length +
       '</label><br><select class="search" id="pick">' +
       options(
-        selected.map((v) => [
+        selected.map((v, i) => [
           v.id,
-          v.chapterExercise ? v.ch.title : v.id + " · " + v.tema,
+          mode === "varianter" ? "Exercise " + (i+1) + " · " + v.tema : v.id + " · " + v.tema,
         ]),
         q.id,
       ) +

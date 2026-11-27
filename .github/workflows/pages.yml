@@ -34,6 +34,8 @@ jobs:
           mkdir -p _site/visdat/kilder
           cp index.html _site/index.html
           cp visdat/*.html visdat/*.css visdat/*.js _site/visdat/
+          mkdir -p _site/visdat/oppgavebilder
+          cp visdat/oppgavebilder/*.webp _site/visdat/oppgavebilder/
           cp visdat/kilder/eksamen*.json visdat/kilder/eksamensanalyse*.md visdat/kilder/pensumdekning*.md _site/visdat/kilder/
 
       - name: Upload Pages artifact

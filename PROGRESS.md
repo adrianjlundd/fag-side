@@ -83,3 +83,25 @@ Edge-testen under /fag-side/ bestod for alle 15 kapitler og 134 eksamenslenker, 
 - [x] `cnn` · Convolutional networks: manuelt oversatt og gjennomgått, 3 avsnitt med full forklaring, øving, hint og svar. Opprinnelige ankre, eksempler og kildeplasseringer beholdt. Integrert nettleserkontroll bestod i begge språk ved 1280, 375 og 320 piksler.
 
 - [x] `transformer` · Vision Transformer: manuelt oversatt og gjennomgått, 4 avsnitt med full forklaring, øving, hint og svar. Opprinnelige ankre, eksempler og kildeplasseringer beholdt. Integrert nettleserkontroll bestod i begge språk ved 1280, 375 og 320 piksler.
+
+## Prøveeksamen · 26. november 2026
+
+Fagforsiden har fått en separat inngang til prøveeksamen på norsk og engelsk. De tre filene visdat/proveeksamen.{html,css,js} inneholder åtte egenlagde oppgaver med hver sin figur, to delspørsmål, kladd og skjult løsningsforslag. Emnene er transformasjonsrekkefølge, randbehandling, scenegrafer, regionvekst, klipping, DFT, projeksjon og CNN. Pensumkartet og det lokale Graphify-søket ga faglige holdepunkter. Tall og figurer er laget for settet. README og shell.js er oppdatert.
+
+Testet via HTTP under /fag-side/ med Edge på begge språk ved 1280, 375 og 320 piksler. Inngang, åtte figurer, kladd etter oppfriskning, tastaturstyrt gjennomgang og alle åtte faglenker på begge språk bestod. Ved utvidelse med flere sett kan resterende mål i pensumkartet brukes til å velge oppgavene.
+
+Prøveeksamenen er utvidet til to timer. De opprinnelige åtte oppgavene etterfølges av fire fordypningsoppgaver om pikseldekning, histogramutjevning, Phong-refleksjon og selvoppmerksomhet. Hver ny oppgave har figur, tre delspørsmål og løsningsforslag. Tidsbudsjettet er 56 + 56 minutter til oppgavene og 8 minutter til egenkontroll. Summen er 80 øvingspoeng. Prøveeksamenen, fagforsiden, språkfilen og README er oppdatert. Edge-testen bestod på begge språk ved 1280, 375 og 320 piksler, inkludert poengsum, 12 figurer, faglenker, kladd og svarvisning. Tidsbruken er et anslag.
+
+Sett 2 er ferdig. 12 nye illustrerte oppgaver med 28 delspørsmål, 80 poeng og to timer ligger i visdat/proveeksamen2.js. Eksamensanalysen og pensumkartet ligger til grunn. Graphify-treff på H24-11-b og H25-09 støtter prioriteringen av bitfordeling. Begge sett har separat kladd og en samlet, direkte lenkbar fasit med mellomregninger. Fagforsiden og README viser begge inngangene. Edge-testen bestod på norsk og engelsk under prosjektstien med 320, 375 og 1280 pikslers bredde, tastatur, poengsummer, kladder, løsningshefter og 48 oppslag fra oppgaver til fagavsnitt på tvers av språk og sett.
+
+## Oppgavetekst og figurer · 27. november 2026
+
+Alle 55 fagoppgaver i H24 og H25 vises med kilde og bildeutsnitt fra NoAnswers. Registerets 134 del-ID-er peker til riktig oppgave. 70 tapsfrie WebP-bilder ligger i visdat/oppgavebilder/. To H25-oppgaver har utvidbar visning av oppgaven de viser tilbake til. Egne øvinger har synlig inngang fra fagforsiden og eksamenstreningen og egne navn i oppgavelisten. De to prøveeksamenssettene har fortsatt separate innganger. Sidevisning, språkfil, stilark, README, lokal server og Pages-listen er oppdatert.
+
+Visuelt kontrollert gjengitte kildesider og utsnitt, særlig skillet på H25 s. 6. Edge-testen på port 8198 bekreftet 134 oppgavevalg i begge språk, alle 70 bilder, egne øvinger uten synlige eksamens-ID-er, kildehenvisninger på tvers av oppgaver, skjulte svar, tastatur og bredder 320, 375 og 1280 piksler. Originalutdragene beholder kildenes språk og eventuelle kildeavvik. Ved nye eksamensfiler utvides register, sidekart og bildeutsnitt samlet.
+
+## Markerte oppgaver · 27. november 2026
+
+«Øv igjen» og den samlede siden merket.html dekker eksamensdeler, egne varianter, kapitteloppgaver og begge prøveeksamener med løsningsvisning. markeringer.js kobler språk og visninger til samme oppgave og lagrer ID-er i informasjonskapsler for studiesidens sti i opptil ett år. I eksamenstreningen velges oppgavebank først, med årgang og tema for tidligere eksamener og bare tema for egne øvinger.
+
+Edge-test under /fag-side/ bestod for lagring etter oppfriskning, ulike markeringer for original og variant, begge prøveeksamener, kapitteloppgaver i to visninger, norsk/engelsk, lenker tilbake, sletting, tastatur, årgangsfilter og 320 pikslers bredde. Ved nye oppgavesett må stabile oppgavenumre videreføres i markeringslisten.

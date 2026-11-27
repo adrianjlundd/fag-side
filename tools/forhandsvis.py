@@ -19,6 +19,8 @@ class Studieside(SimpleHTTPRequestHandler):
             return None
         if target.is_dir():
             target = target / "index.html"
+        if target.parent == ROOT / "visdat" / "oppgavebilder" and target.suffix.lower() == ".webp":
+            return target
         if target.suffix.lower() not in {".html", ".css", ".js", ".json", ".md"}:
             return None
         return target

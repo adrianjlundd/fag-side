@@ -702,6 +702,59 @@ summary {
   max-width: 900px;
   padding-bottom: 40px;
 }
+.exercise-modes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-bottom: 1rem;
+}
+.exercise-modes a {
+  padding: .55rem .9rem;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  font-weight: 600;
+}
+.exercise-modes a[aria-current="page"] {
+  background: var(--deep);
+  color: white;
+}
+.mast nav { flex-wrap: wrap; }
+.retry-button, .retry-list button {
+  background: var(--paper);
+  color: var(--deep);
+  border: 1px solid var(--rule);
+  border-radius: .35rem;
+  padding: .45rem .8rem;
+  font: inherit;
+}
+.retry-button { margin-block: .6rem; }
+.retry-button[aria-pressed="true"] { background: var(--soft); border-color: var(--green); }
+[data-page="marked"] main { padding-block: 2rem; }
+.retry-list { padding: 0; list-style: none; max-width: 55rem; }
+.retry-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: .7rem;
+  border-bottom: 1px solid var(--rule);
+}
+.exam-scan {
+  margin: 1rem 0;
+  border: 1px solid var(--rule);
+  background: white;
+}
+.exam-scan img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.exam-scan figcaption {
+  padding: .5rem .75rem;
+  background: var(--soft);
+  color: var(--body);
+  font-size: .9rem;
+}
 .sr-only {
   position: absolute;
   width: 1px;
