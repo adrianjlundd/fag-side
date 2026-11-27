@@ -105,3 +105,7 @@ Visuelt kontrollert gjengitte kildesider og utsnitt, særlig skillet på H25 s. 
 «Øv igjen» og den samlede siden merket.html dekker eksamensdeler, egne varianter, kapitteloppgaver og begge prøveeksamener med løsningsvisning. markeringer.js kobler språk og visninger til samme oppgave og lagrer ID-er i informasjonskapsler for studiesidens sti i opptil ett år. I eksamenstreningen velges oppgavebank først, med årgang og tema for tidligere eksamener og bare tema for egne øvinger.
 
 Edge-test under /fag-side/ bestod for lagring etter oppfriskning, ulike markeringer for original og variant, begge prøveeksamener, kapitteloppgaver i to visninger, norsk/engelsk, lenker tilbake, sletting, tastatur, årgangsfilter og 320 pikslers bredde. Ved nye oppgavesett må stabile oppgavenumre videreføres i markeringslisten.
+
+## Publisering · 27. november 2026
+
+Commit `fcf98c8` på main inkluderer begge prøveeksamener, oppgavebildene, markeringene og oppdatert README. Før push bestod innholdskontrollen (15 kapitler, 73 avsnitt, 134 eksamensdeler), JavaScript-syntakssjekken og Edge-testene for begge språk, 70 bilder, løsninger og informasjonskapsler. [GitHub Pages-kjøringen](https://github.com/adrianjlundd/fag-side/actions/runs/45967955920) fullførte publiseringen.
