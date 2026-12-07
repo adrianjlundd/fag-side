@@ -1,5 +1,9 @@
 # Arbeidslogg for visdat
 
+## Kamerabaser og Fourier · lokal tekstrevisjon · 7. desember 2026
+
+Kompendiet forklarer nå kamerakoordinater gjennom forflytningen fra øyet til punktet og tre målbare komponenter før matrisen bygges radvis. DFT-avsnittet bruker samme pikselrad til å introdusere middelverdi, vekslende lysstyrke og de tilsvarende Fourier-koeffisientene. Eksemplet med vertikale striper forklarer retningen i spekteret. Lokal Edge-kontroll under prosjektstien bestod ved 320, 375 og 1280 piksler for ankre, tastaturnavigasjon, formelvisning og sidebredde.
+
 ## Engelsk teorikompendium · 7. desember 2026
 
 Lagt til `visdat/compendium.html` med eget stilark og inngang fra fagforsiden på begge språk. Artikkelen har 15 kapitler og 73 fagavsnitt med stabile ankre og kildeplasseringer. Geometriske transformasjoner etablerer konvensjonene for koordinater, matriser og eksempler. En hierarkisk innholdsfortegnelse og en oversikt over H26-forelesningsdatoene gir to innganger til stoffet.
