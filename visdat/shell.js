@@ -25,6 +25,7 @@ window.visdatNorwegianShell = {
   "computing": "databehandling",
   "From geometry to pixels, from pixels to meaning. Learn the syllabus step by step and apply the methods to exam questions.": "Fra geometri til piksler, fra piksler til mening. Lær pensum steg for steg og prøv metodene på eksamensoppgaver.",
   "Start learning": "Start læringsstien",
+  "Theory compendium (EN)": "Teorikompendium (EN)",
   "HEIGHT FIELD": "HØYDEFELT",
   "Sampling density": "Prøvetetthet",
   "LEARNING PATH": "LÆRINGSSTIEN",

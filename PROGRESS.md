@@ -1,5 +1,13 @@
 # Arbeidslogg for visdat
 
+## Engelsk teorikompendium · 7. desember 2026
+
+Lagt til `visdat/compendium.html` med eget stilark og inngang fra fagforsiden på begge språk. Artikkelen har 15 kapitler og 73 fagavsnitt med stabile ankre og kildeplasseringer. Geometriske transformasjoner etablerer konvensjonene for koordinater, matriser og eksempler. En hierarkisk innholdsfortegnelse og en oversikt over H26-forelesningsdatoene gir to innganger til stoffet.
+
+Sammenholdt de gjennomgåtte engelske kapitlene med pensumkartets 73 oppføringer, emneinformasjonen og begge forelesningsplanene. Søkte i lokal Graphify over stdio. Kontrollerte sammensatte transformasjoner i CGVIZ kapittel 3, PDF-side 18, perspektivdivisjonen i kapittel 4, PDF-side 44, og DFT-fortegnet i Frequency, PDF-side 35. ARM-foredraget, den separate CG-introduksjonsfila og UDL-boka mangler i kildesamlingen. Avgrensningen står i artikkelens «Sources and scope».
+
+Edge-test over HTTP under `/fag-side/` bestod ved 320, 375 og 1280 piksler. Kontrollerte forsidelenken på begge språk, hopp til artikkel, tastaturbetjening av innholdsfortegnelsen, alle interne lenkemål, unike ID-er og direkte åpning og oppfriskning av fire fagankre. Alle 24 MathML-uttrykk og begge figurer hadde synlig utstrekning innenfor skjermen. Inspiserte perspektivmatrisen og pivotfiguren ved 320 piksler. Ingen horisontal sideoverskridelse eller JavaScript-feil. Arbeidslogg, graf og emneinformasjon ga 404 på forhåndsvisningsserveren. Den eksisterende publiseringslisten omfatter den nye HTML- og CSS-fila.
+
 ## Full tospråklig utgave · ferdig lokalt · 21. november 2026
 
 - Brukeren godkjente sammenligningskapitlet og bestilte videreføring. Alle 15 kapitler og 73 avsnitt er nå manuelt oversatt og gjennomgått uten bruk av modellutkastene. Kapittelvise ferdigmarkeringer står nederst. Forklaringer, mellomregninger, oppgaver, hint og svar er bevart; ingen leksjoner er forkortet.
