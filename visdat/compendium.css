@@ -31,6 +31,12 @@ summary { padding: .45rem .12rem; cursor: pointer; border-bottom: 1px solid var(
 nav ul { padding-left: 1.6rem; }
 nav li { margin: .5rem 0; }
 .scope { display: inline-block; margin-top: 1rem; }
+.addition { margin: 1.75rem 0; padding: .5rem 0 .5rem clamp(.75rem,2vw,1.4rem); border-left: 3px solid #719279; }
+.addition h4 { font: bold 1.32rem/1.25 Georgia, serif; }
+.addition-source, .addition-links { color: #48574c; font: .86rem/1.5 var(--sans); }
+.addition-links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .45rem 1rem; padding: .6rem 0; }
+.updates li { margin: .35rem 0; }
+@media print { .addition-links, .updates { display: none; } }
 article { min-width: 0; overflow-wrap: anywhere; }
 .division { padding: .6rem 0; border-block: 1px solid var(--accent); color: var(--accent); }
 .chapter { margin: 2.4rem 0 4.2rem; }

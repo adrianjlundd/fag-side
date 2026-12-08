@@ -1,5 +1,11 @@
 # Arbeidslogg for visdat
 
+## Lesesti for tillegg · 8. desember 2026
+
+De tolv radene i dekningskontrollen nedenfor er fulgt opp med 26 kildebelagte tillegg inne i de eksisterende fagavsnittene. «What’s new · 8 Dec» på toppen og i innholdsfortegnelsen viser en samlet oversikt. Hvert tillegg har datomerking, eget anker og lenke til neste nye tekst. Z-fighting er lenket separat som tidligere tillegg. ARM-foredraget og den separate CG-infofila mangler fortsatt som kilder, og UDL er fortsatt avgrenset som støttelitteratur.
+
+Testet lokalt over HTTP under prosjektstien i Edge ved 320, 375 og 1280 piksler. Alle 26 hopp fungerte med tastatur fra oversikten til siste tillegg og tilbake. Kontrollert samsvar mellom oversikten og leserekkefølgen, datert tekst med kildeplasseringer, direkte åpning og oppfriskning ved CLAHE, eksisterende kapittelankre, MathML, figurer og sidebredde.
+
 ## Z-fighting og faglig dekningskontroll · 8. desember 2026
 
 Endring i artikkelen: ett engelsk avsnitt under «Culling and the depth buffer», direkteanker `#z-fighting` og kilde til CGVIZ kap. 1 s. 19–20. Eksemplet forklarer begrenset dybdepresisjon og flimring mellom nesten sammenfallende flater. Edge-kontrollen etter rettelsen bestod ved 320, 375 og 1280 piksler. Øvrige funn nedenfor er rapporterte mangler, ikke nye avsnitt.
