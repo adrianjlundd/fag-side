@@ -33,6 +33,7 @@ jobs:
           rm -rf _site
           mkdir -p _site/visdat/kilder
           cp index.html _site/index.html
+          cp -R TMA4135 _site/TMA4135
           cp visdat/*.html visdat/*.css visdat/*.js _site/visdat/
           mkdir -p _site/visdat/oppgavebilder
           cp visdat/oppgavebilder/*.webp _site/visdat/oppgavebilder/

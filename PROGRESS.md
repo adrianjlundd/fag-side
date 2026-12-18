@@ -150,3 +150,7 @@ Edge-test under /fag-side/ bestod for lagring etter oppfriskning, ulike markerin
 ## Publisering · 27. november 2026
 
 Commit `fcf98c8` på main inkluderer begge prøveeksamener, oppgavebildene, markeringene og oppdatert README. Før push bestod innholdskontrollen (15 kapitler, 73 avsnitt, 134 eksamensdeler), JavaScript-syntakssjekken og Edge-testene for begge språk, 70 bilder, løsninger og informasjonskapsler. [GitHub Pages-kjøringen](https://github.com/adrianjlundd/fag-side/actions/runs/45967955920) fullførte publiseringen.
+
+## Fagvelger og TMA4135 · 18. desember 2026
+
+Forsiden lenker til visdat/ og TMA4135/. Gamle rotlenker med anker eller spørring går fortsatt til visdat/. Pages bygger begge fag. TMA4135 inneholder bare publiseringsmappen fra matteprosjektet.
